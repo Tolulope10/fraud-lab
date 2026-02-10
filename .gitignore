@@ -1,0 +1,9 @@
+# generated data
+data/raw/*.csv
+data/processed/*.parquet
+outputs/daily_metrics.csv
+outputs/figures/*.png
+
+# allow small examples if you want
+!data/raw/*sample*.csv
+!outputs/figures/example*.png
